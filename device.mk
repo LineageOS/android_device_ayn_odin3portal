@@ -7,9 +7,14 @@
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/fts_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/fts_ts.idc
 
+# Lights
+PRODUCT_PACKAGES += \
+    android.hardware.light-service.lineage
+
 # Overlay
 PRODUCT_PACKAGES += \
     Frameworks-Odin3Portal-Overlay \
+    LineageSDK-Odin3Portal-Overlay \
     Settings-Odin3Portal-Overlay
 
 # Soong namespaces
