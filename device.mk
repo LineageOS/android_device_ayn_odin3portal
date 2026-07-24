@@ -17,6 +17,10 @@ PRODUCT_PACKAGES += \
     LineageSDK-Odin3Portal-Overlay \
     Settings-Odin3Portal-Overlay
 
+# Recovery
+PRODUCT_PACKAGES += \
+    recovery_rgb
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
