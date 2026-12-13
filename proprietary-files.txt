@@ -81,3 +81,6 @@ vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_cmd_mode_dsi_visionox_1080p_p
 
 # Sensors
 vendor/etc/sensors/config/pakala_qmc6308_0.json
+
+# WiFi firmware
+persist/bdwlan.elf:vendor/firmware/bdwlan.elf
