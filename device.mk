@@ -24,6 +24,9 @@ PRODUCT_PACKAGES += \
     LineageSDK-Odin3Portal-Overlay \
     Settings-Odin3Portal-Overlay
 
+# Power
+$(call soong_config_set,qtipower,tap_to_wake_node,/sys/bus/i2c/drivers/fts_ts/3-0038/fts_gesture_mode)
+
 # Recovery
 PRODUCT_PACKAGES += \
     recovery_rgb
